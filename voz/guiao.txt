@@ -1,5 +1,5 @@
 # Falas do Fósforo. "grupo: fala". || pausa dramática, ~ tom seco e irónico, + a correr. O resto é dito com entusiasmo
-ab: Muito boa noite! Bem-vindos ao Passa a Bomba, o único concurso sem orçamento, sem prémios,||~e sem seguro!
+ab: Boa noite a todos! O Passa a Bomba está no ar! Sem orçamento, sem prémios,||~e sem seguro!
 ab: Boa noite, Portugal!||~E boa noite a vocês, que só vieram pela comida.
 ab: Ora muito boa noite! Bem-vindos ao programa que a televisão||~recusou três vezes!
 ab: Olá, olá, olá! Se estão a ver isto,||~é porque o comando está longe.
@@ -13,7 +13,7 @@ cn: Vamos lá ver quem temos hoje! Olhem bem para eles!||~Daqui a pouco há meno
 cn: Uma salva de palmas para os concorrentes! Eu pedi os melhores!||~Vieram estes.
 cn: Olhem-me só para estes concorrentes! Tanta confiança!||~Tão pouco motivo.
 rg: Isto é muito simples! Respondem ao desafio, passam a bomba, e não a deixam rebentar na mão!||~Já vi gente com curso falhar nisto.
-rg: As regras! Resolvem, passam e fogem! Quem ficar com a bomba perde uma vida!||~E a dignidade.
+rg: Oiçam bem as regras! Resolvem, passam e fogem! Quem ficar com a bomba perde uma vida!||~E a dignidade.
 vm: Acendam o rastilho! Que comece a desgraça!
 vm: Luzes! Rastilho! E seja o que Deus quiser!
 vm: Estão preparados?||~Pois! Eu também não!
@@ -36,7 +36,7 @@ gn: Palmas! Mais palmas! Mais!||~Pronto, já chega.
 sq: Outra vez? Mas alguém trave esta pessoa!
 sq: Isto já não é sorte!||~É falta de adversários.
 sq: Mais uma vitória! Eu, se fosse aos outros, mudava de jogo!
-ad: E foi assim o Passa a Bomba! Eu sou o Fósforo! Arrumem a sala,||~que eu não arrumo!
+ad: Acabou o Passa a Bomba! Arrumem a sala,||~que eu não arrumo!
 ad: É tudo por hoje! Se gostaram, contem aos amigos! Se não gostaram,||~contem aos inimigos!
 ad: Boa noite, e lembrem-se! A amizade é importante!||A desforra é mais!
 ad: E assim acaba mais uma noite!||~Ninguém ficou mais inteligente.
@@ -58,7 +58,7 @@ fio: Atenção, que estás por um fio! Responde depressa!
 fio: Última vida! Já escolheste a desculpa?
 bum: Bum! E lá se foi uma vida!
 bum: Ai, cheira a queimado!||~E desta vez não sou eu!
-bum: Ficou com ela na mão!||~Um clássico!
+bum: Ficou com a bomba na mão!||~Um clássico!
 bum: Mas que explosão tão bonita!||~Para quem viu de longe.
 bum: Alguém traga uma vassoura!
 bum: Tanta gente à volta, e a bomba ficou contigo!||~É destino!
@@ -70,7 +70,7 @@ bum: Era para passar aos outros!||~É esse o jogo!
 bum: A bomba rebentou, e o orgulho também!
 bum: Que maravilha! Outra vez, em câmara lenta!
 tz: Por um triz! E com um sorriso na cara, viram?
-tz: Safou-se no último segundo! Que nojo de sorte!
+tz: Escapou no último segundo! Mas que sorte!
 tz: Passou a bomba e fugiu!||~Isto é que é amizade!
 tz: Um segundo antes! Isto não é maldade, é talento!
 fora: E temos um fantasma!||~Menos um para jantar!
@@ -80,7 +80,7 @@ fora: Adeus, adeus! Agora podes assombrar os outros!
 fora: E saiu do jogo! Deixa saudades?||~Vamos fingir que sim.
 fora: Está fora! A família já foi avisada!
 erro: Não!
-erro: Ai, que desgraça!
+erro: Mas que desgraça é esta?
 erro: Errado! Mas com muita confiança!
 erro: Respira! Mas depressa!
 erro: A sério?
@@ -140,7 +140,7 @@ duo: Só restam duas pessoas!||~Uma delas vai ficar insuportável.
 duo: É a final! É a final! Já não há amigos, só há bomba!
 duo: Dois finalistas, uma bomba!||~É quase um poema.
 len: Então? Estamos à espera!
-len: Não tenhas pressa!||~É só uma bomba.
+len: Sem pressa nenhuma!||~É só uma bomba.
 len: Queres um café, enquanto pensas?
 len: Vá lá, que eu já envelheci dois anos!
 len: Olha que o tempo está a passar!
@@ -152,5 +152,116 @@ esc: Mas estás a fazer uma lista de inimigos?
 esc: Escolhe depressa, que a bomba não espera!
 esp: Estou à espera! Tenho tempo!||~Não tenho mais nada.
 esp: Falta gente! Chamem o vizinho! Chamem a avó!
-esp: Então? Eu arranjei o cabelo para isto!
+esp: Então? Eu penteei-me para isto!
 per: Respondam às perguntas com sinceridade!||~Eu depois uso isso contra vocês.
+ab: Senhoras e senhores, meninos e meninas! O espetáculo vai começar!||~Infelizmente, é este.
+ab: Bem-vindos! Hoje temos emoção, temos perigo, temos drama!||~Só não temos dinheiro.
+ab: Olá, minha gente! Sentem-se, estejam à vontade!||~Os vizinhos já foram avisados.
+eu: Eu sou o Fósforo! Bonito, talentoso e muito modesto!||~Principalmente bonito.
+eu: Sou o Fósforo, e tenho a cabeça quente!||~É mesmo assim, é de família.
+cn: E aqui estão eles, os concorrentes!||~Peço desculpa desde já.
+cn: Temos concorrentes de luxo!||~Estavam em promoção.
+rg: Atenção às regras, que eu só explico uma vez! Respondem, passam a bomba, e rezam!||~Dúvidas? Também eu.
+vm: Agarrem-se às cadeiras! Vai começar!
+vm: Música! Luzes! Pânico!
+vt: Querem mais? Eu tenho mais!
+vt: Lá vamos nós! A vergonha é gratuita!
+vt: Ainda há amigos nesta sala?||~Vamos tratar disso.
+gn: É a vitória da noite! Chamem os jornais!||~Não venham, afinal não é preciso.
+gn: Quem diria! Eu não diria!
+gn: Temos campeão! A humildade fica para amanhã!
+gn: Ganhou com classe, com garra,||~e com imensa sorte.
+ad: Vão com cuidado! E digam que fui eu que vos convidei!
+ad: Por hoje é tudo! Peçam desculpa uns aos outros!||~Ou não. É mais divertido.
+ad: Adoro-vos a todos!||~Uns mais do que outros.
+ini: Parabéns! Ganhaste uma bomba!
+ini: Mãos firmes, cabeça fria! Vai!
+ini: Tu, sim, tu! Não te escondas!
+ini: Confio em ti!||~Isto não é verdade, mas ajuda.
+ini: Pensa depressa, passa mais depressa!
+ini: É a tua vez de brilhar!||~Ou de explodir.
+fio: Uma vida! Só uma! Eu nem consigo ver isto!
+fio: Se rebentar agora, acabou!||~Mas sem nervos!
+bum: Isso é que foi rebentar com estilo!
+bum: Aplausos para a explosão!||~Para o jogador, nem tanto.
+bum: Eu ouvi isso lá do camarim!
+bum: Os bombeiros mandam cumprimentos!
+bum: Era só carregar num botão! Só isso!
+bum: Lá se foi o penteado!
+bum: Tinhas uma tarefa! Uma!
+tz: Que golpe baixo! Adorei!
+tz: Isso foi maldade pura! Bravo!
+fora: Saiu com estrondo! Literalmente!
+fora: Foi para um sítio melhor!||~O sofá.
+fora: Já não joga, mas ainda pode chatear!
+erro: Isso nem perto!
+erro: Queres tentar com os olhos abertos?
+erro: Ui, ui, ui! Isso vai doer!
+erro: Eu também me engano!||~Mas não assim.
+erro: Coragem! Só faltam as respostas certas!
+erro: Falhou! Mas com elegância!
+sab: Cuidado, que há fantasmas nesta casa!
+rap: Mais rápido do que eu a fugir das contas!
+rap: Isso é que é cabeça!
+rap: Estás a fazer batota?||~Continua.
+bra: Que máquina! Que classe! Que nervos!
+pes: Isto é amor, ou é ódio?
+pes: Chamem um árbitro! Ou um padre!
+dobro: Vale a dobrar! O dobro do drama, o dobro da vergonha!
+cego: Esta bomba não ouve ninguém!||~Faz lembrar os meus sobrinhos.
+curto: Este rastilho é mais curto do que o meu ordenado!
+ent: Bem-vindos! Não toquem em nada!||~Sobretudo na bomba.
+ent: Cada vez mais gente! Isto vai correr muito mal!
+rv: Obrigado pela partilha! Não era preciso!
+rv: Vou fingir que não ouvi!
+rv: E pensavam vocês que se conheciam!
+duo: Olhem-se nos olhos! Um de vocês vai perder!
+len: Acorda! A bomba é tua!
+len: Isso é para hoje?
+len: Já telefonaste a um amigo?
+esc: Aponta e atira! É fácil!
+esc: Escolhe quem te deve dinheiro!
+prim: E está inaugurado o espetáculo!
+prim: Primeira explosão da noite!||~Que emoção. Estou arrepiado.
+prim: Começou! Já cheira a derrota!
+prim: Alguém tinha de ser a primeira vítima!
+lid: Caiu quem ia à frente! Que alegria!
+lid: Nem a coroa te salvou!
+lid: O trono está a arder! Literalmente!
+lid: Quem manda aqui já não manda nada!
+meio: Ai, que nervos! Eu não aguento isto!
+meio: Está quase! Está quase! Ou talvez não!
+meio: Alguém está a suar! Sou eu!
+meio: Não parem! Não parem!
+meio: Isto está quente! Isto está muito quente!
+meio: Estão a ouvir? É o rastilho!
+meio: Mais depressa, que isto não é uma repartição!
+meio: Eu, no vosso lugar, tinha medo!
+pas: Toma, que é para ti!
+pas: Aí vai ela!
+pas: Presente! Sem talão de troca!
+pas: Que grande amigo!
+pas: E agora é contigo!
+pas: Foge daí, foge daí!
+pas: Já passou para o outro!
+pas: Isso não se faz! Faz-se, faz-se!
+com: Então, começamos ou marcamos para amanhã?
+com: Já somos que chegue! Carreguem no botão!
+com: Estou pronto! A bomba está pronta! E vocês?
+com: Eu ganho à hora, mas não abusem!
+com: Quanto mais esperam, mais ela aquece!
+ano: Boa noite, e bom ano a todos! Bem-vindos à última vergonha do ano!||~Ou à primeira. Depende das horas.
+ano: É noite de passagem de ano! Há passas, há espumante, e há uma bomba!||~O que é que pode correr mal?
+ano: Feliz ano novo, minha gente! Novo ano, novas derrotas!
+adn: Um ótimo ano para todos! Menos para quem perdeu!||~Esse já começou mal.
+adn: Que o novo ano vos traga saúde, dinheiro, e melhores reflexos!
+tod: Todos ao botão! O último fica com a bomba!
+tod: Atenção! Agora jogam todos ao mesmo tempo! O mais lento leva um presente!
+tod: Telemóveis na mão! Esta pergunta é para todos!
+tod: Todos ao botão! Quem ficar para último, já sabe!
+tod: Quem é o mais rápido desta sala? Todos ao botão!
+ult: Temos aqui um caracol! A bomba é tua!
+ult: Devagar se vai ao longe!||~Mas não neste jogo.
+ult: Alguém adormeceu! Toma, acorda com isto!
+ult: Ficaste para último! Que surpresa!||~Não é surpresa nenhuma.
+ult: O último a chegar leva a bomba para casa!
