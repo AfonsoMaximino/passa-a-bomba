@@ -1,6 +1,7 @@
 # Grava as falas de guiao.txt com a voz portuguesa "tugão" (Piper, dados CC0) e junta tudo em public/voz.mp3 e public/voz.json.
 # Cada fala é gravada várias vezes; um verificador de fala fica com a que se percebe melhor.
-import glob,re,json,difflib,unicodedata,subprocess,sys,numpy as np,soundfile as sf,sherpa_onnx as S
+import glob,re,json,difflib,unicodedata,subprocess,sys,numpy as np,soundfile as sf,sherpa_onnx as S,parselmouth as pm
+from parselmouth.praat import call
 from concurrent.futures import ProcessPoolExecutor
 from piper import PiperVoice,SynthesisConfig
 SR=22050;W=glob.glob('sherpa-onnx-nemo*/')[0]
@@ -12,19 +13,27 @@ def prepara():
  V=PiperVoice.load(glob.glob('vits-piper*/*.onnx')[0]);R=S.OfflineRecognizer.from_transducer(encoder=W+'encoder.int8.onnx',decoder=W+'decoder.int8.onnx',joiner=W+'joiner.int8.onnx',tokens=W+'tokens.txt',model_type='nemo_transducer',num_threads=1)
 def nota(a,x):
  s=R.create_stream();s.accept_waveform(SR,np.concatenate([np.zeros(4000),a,np.zeros(6000)]).astype(np.float32));R.decode_stream(s);return difflib.SequenceMatcher(None,nz(x),nz(s.result.text)).ratio()
+def anima(a,ex,tom,ac):
+ # voz de apresentador: tom mais alto, altos e baixos maiores e ênfase nas sílabas fortes. Devolve também o movimento em semitons
+ s=pm.Sound(a,SR);m=call(s,'To Manipulation',.01,70,420);t=call(m,'Extract pitch tier');n=call(t,'Get number of points')
+ if n<4:return a,0
+ X,F=(np.array([call(t,c,i) for i in range(1,n+1)]) for c in('Get time from index','Get value at index'));md=np.exp(np.mean(np.log(F)));N=np.clip(md*(F/md)**ex*2**(tom/12),85,400);q=call('Create PitchTier','q',0,s.duration)
+ for x,f in zip(X,N):call(q,'Add point',float(x),float(f))
+ call([q,m],'Replace pitch tier');b=call(m,'Get resynthesis (overlap-add)').values[0];g=np.interp(np.arange(len(b))/SR,X,(F/md)**ac);k=1323
+ return b*np.convolve(np.pad(g,k,'edge'),np.ones(2*k+1)/(2*k+1),'valid'),float(np.std(12*np.log2(N)))
 def grava(j):
  id,t=j
  if V is None:prepara()
  o=[];N=[];P=t.split('||')
  for i,x in enumerate(P):
-  v=.86 if x.strip()[0]=='~' else .95;x=limpo(x);m=(-1,)
-  for k in range(12):
-   a=np.concatenate([c.audio_float_array for c in V.synthesize(x,SynthesisConfig(length_scale=1/v,noise_scale=.62 if k%2 else .5,noise_w_scale=.8))]).astype(float)
-   w=np.where(np.abs(a)>.004)[0];a=a[max(0,w[0]-900):w[-1]+1500].copy();a[:60]*=np.linspace(0,1,60);a[-400:]*=np.linspace(1,0,400)
-   q=nota(a,x)
-   if q>m[0]:m=(q,a)
-   if q>.97 or k>4 and m[0]>.85:break
-  N.append(m[0]);o+=[m[1]/np.abs(m[1]).max()*.85,np.zeros(int(SR*(.42 if i+1<len(P) else 0)))]
+  v,ex,tom,ac=(.93,1.2,-.5,.4) if x.strip()[0]=='~' else (1.08,1.4,2,.6);x=limpo(x);m=(-1,)
+  for k in range(10):
+   a=np.concatenate([c.audio_float_array for c in V.synthesize(x,SynthesisConfig(length_scale=1/v,noise_scale=.75 if k%2 else .62,noise_w_scale=.9))]).astype(float)
+   w=np.where(np.abs(a)>.004)[0];a,mv=anima(a[max(0,w[0]-900):w[-1]+1500],ex,tom,ac);a=a.copy();a[:60]*=np.linspace(0,1,60);a[-400:]*=np.linspace(1,0,400)
+   q=nota(a,x);Q=min(q,.96)+min(.1,mv*.014)
+   if Q>m[0]:m=(Q,a,q)
+   if k>2 and m[2]>.93 or k>5 and m[2]>.85:break
+  N.append(m[2]);o+=[m[1]/np.abs(m[1]).max()*.85,np.zeros(int(SR*(.3 if i+1<len(P) else 0)))]
  f=f'/tmp/{id}.wav';sf.write(f,np.concatenate(o),SR)
  # timbre de estúdio
  subprocess.run(['ffmpeg','-y','-v','error','-i',f,'-af','highpass=f=75,equalizer=f=170:t=q:w=1:g=2.5,equalizer=f=380:t=q:w=1.2:g=-2,equalizer=f=3200:t=q:w=1:g=3,acompressor=threshold=-20dB:ratio=3:attack=6:release=120:makeup=4dB,apad=pad_dur=0.12,aecho=0.9:0.5:23|41:0.07|0.05,alimiter=limit=0.9','-ar',str(SR),'-ac','1',f+'.x.wav'],check=True)
@@ -46,6 +55,12 @@ def palmas(d=3.4):
   while p<d:
    i=int(p*SR);o[i:i+900]+=k*g*rng.uniform(.6,1);p+=1/r*rng.uniform(.85,1.15)
  o=o[:int(d*SR)];x=T(d);return o*np.minimum(1,x/.35)*np.clip((d-x)/1.1,0,1)
+def viva():
+ # a plateia em festa: palmas com assobios
+ o=palmas(4.2)
+ for p,a,b,d in((.3,1500,2700,.5),(.75,1900,2900,.35),(1.25,1700,3000,.6),(2.1,1600,2600,.45)):
+  x=T(d);f=a+(b-a)*np.sin(np.pi*np.minimum(1,x/d*1.15))**.7;poe(o,np.sin(2*np.pi*np.cumsum(f)/SR)*np.sin(np.pi*x/d)**.5*2.2,p)
+ return o
 def jingle():
  b=.17;o=np.zeros(int(3.1*SR))
  for p,n,l in((0,67,1),(1,67,1),(2,72,2),(4,76,1),(5,74,1),(6,72,1),(7,76,1),(8,79,5)):
@@ -68,8 +83,8 @@ if __name__=='__main__':
  if len(sys.argv)>1:J=J[:int(sys.argv[1])]
  with ProcessPoolExecutor(int(sys.argv[2]) if len(sys.argv)>2 else 4) as e:C=list(e.map(grava,J))
  tab={};o=[np.zeros(int(.3*SR))];pos=.3
- for id,a in [c[:2] for c in C]+[(n,f()/1) for n,f in(('palmas',palmas),('jingle',jingle),('tambor',tambor),('pum',pum))]:
-  if id in('palmas','jingle','tambor','pum'):a=a/np.abs(a).max()*.55
+ for id,a in [c[:2] for c in C]+[(n,f()/1) for n,f in(('palmas',palmas),('viva',viva),('jingle',jingle),('tambor',tambor),('pum',pum))]:
+  if id in('palmas','viva','jingle','tambor','pum'):a=a/np.abs(a).max()*.55
   k=int(.28*SR);tab[id]=[round(pos,3),round(len(a)/SR,2)];o+=[a,np.zeros(k)];pos+=(len(a)+k)/SR
  sf.write('/tmp/voz.wav',np.tanh(np.concatenate(o)),SR);subprocess.run(['ffmpeg','-y','-v','error','-i','/tmp/voz.wav','-c:a','libmp3lame','-b:a','56k','-ac','1','public/voz.mp3'],check=True)
  json.dump({'t':tab,'x':G},open('public/voz.json','w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
