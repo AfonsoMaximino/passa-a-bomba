@@ -1,0 +1,30 @@
+# Volta a gravar a voz do apresentador quando o guião muda
+name: Gravar voz
+on:
+  push:
+    paths: ['voz/**', '.github/workflows/voz.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  gravar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          sudo apt-get update -q && sudo apt-get install -yq ffmpeg
+          pip install -q piper-tts sherpa-onnx soundfile numpy
+          B=https://github.com/k2-fsa/sherpa-onnx/releases/download
+          curl -sSfL $B/tts-models/vits-piper-pt_PT-tugao-medium.tar.bz2 | tar xj
+          curl -sSfL $B/asr-models/sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8.tar.bz2 | tar xj
+      - run: OMP_NUM_THREADS=1 python voz/gera.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/voz.mp3 public/voz.json
+          git diff --cached --quiet || git commit -m "Voz do apresentador"
+          git pull --rebase -q && git push
