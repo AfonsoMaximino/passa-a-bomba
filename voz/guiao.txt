@@ -284,3 +284,8 @@ tsa: Sabotagem! Isto é jogo sujo, e eu adoro!
 tsa: Alguém do outro lado mexeu nisto!
 tsa: Que maldade! Trocaram-te o desafio!
 tsa: Sabotagem! Eu vi tudo, mas não digo nada!
+sal: Toda a gente atirou! Isto já é uma salada!
+sal: Que pontaria! Nem um tomate se perdeu!
+sal: Tanto tomate! Agora só falta a alface!
+sal: Ninguém teve pena! Ninguém!
+sal: Chuva de tomates! O público falou!
