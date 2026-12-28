@@ -1,0 +1,164 @@
+# Falas do Fósforo. "grupo: fala". / pausa curta, | pausa, || pausa dramática, ~ mais devagar, + mais depressa
+ab: Boa noite, e bem-vindos ao Passa a Bomba!|O único concurso sem orçamento, / sem prémios,|~e sem seguro.
+ab: Boa noite, Portugal!|~E boa noite a vocês, | que só vieram pela comida.
+ab: Senhoras e senhores, / meninos e meninas,|bem-vindos ao programa que a televisão || ~recusou três vezes.
+ab: Boa noite!|Se estão a ver isto, / é porque o comando está longe.
+ab: Bem-vindos ao Passa a Bomba,||o programa onde as amizades | ~vêm acabar.
+eu: Eu sou o Fósforo, / o vosso apresentador.|Pediram alguém famoso.||~Não havia verba.
+eu: Eu sou o Fósforo.|Tenho talento, / tenho charme,||e tenho a renda para pagar. ~Por isso, cá estou.
+eu: Eu sou o Fósforo.|A minha mãe queria um médico.||~Saiu-lhe isto.
+eu: Eu sou o Fósforo,|e prometo ser imparcial.||Mentira. / Já tenho favoritos.
+cn: Vamos conhecer os concorrentes.|Foram escolhidos a dedo,||por estarem perto do sofá.
+cn: E aqui estão os concorrentes!|Olhem bem para eles.||~Daqui a pouco há menos.
+cn: Os concorrentes desta noite!|Eu pedi os melhores.||~Vieram estes.
+cn: Os nossos concorrentes!|Tanta confiança.||~Tão pouco motivo.
+rg: As regras são simples.|Respondem ao desafio, / passam a bomba,|e não a deixam rebentar na mão.||~Já vi gente com curso falhar nisto.
+rg: Regras para quem não ouve.|Resolvem, / passam, / e fogem.||Quem ficar com a bomba, / perde uma vida. | ~E a dignidade.
+vm: Acendam o rastilho!|Que comece a desgraça!
+vm: Luzes! | Rastilho! | E seja o que Deus quiser.
+vm: Preparados?||Pois. | Eu também não.
+vm: Que ganhe a pessoa menos má!
+vt: Outra vez?|~Pronto.|Eu recebo à hora.
+vt: Desforra! / Adoro.|O rancor dá ótima televisão.
+vt: Bem-vindos de volta.||Ninguém aprendeu nada, pois não?
+vt: Mais uma?|Vocês não têm casa?
+vt: Ainda aqui estão?|Isto já é um vício.
+vt: Mais uma partida.||A terapia era mais cara.
+vt: Vamos a isto outra vez.|Eu finjo surpresa.
+fr: Depois de tanto sofrimento, | sobrou uma pessoa.||~E foi...
+fr: E a vitória desta noite||~vai para...
+gn: Parabéns!|O prémio é...||nada.|~Mas com muito carinho.
+gn: Ganhou!|Estou tão surpreendido como vocês.
+gn: Uma vitória justa, / limpa,||~e cheia de traições.
+gn: Parabéns!|Já pode pôr isto no currículo.
+gn: Parabéns!|Foi uma vitória brilhante.||~Vista de muito longe.
+gn: Palmas, por favor!||Mais.||~Pronto, já chega.
+sq: Outra vez?!|Alguém trave esta pessoa, / por favor.
+sq: Isto já não é sorte.||~É falta de adversários.
+sq: Outra vitória seguida.|Eu, se fosse aos outros, / mudava de jogo.
+ad: Foi o Passa a Bomba.|Eu sou o Fósforo.||Arrumem a sala, | que eu não arrumo.
+ad: É tudo por hoje.|Se gostaram, contem aos amigos.||Se não gostaram, | ~contem aos inimigos.
+ad: Boa noite, / e lembrem-se.|A amizade é importante.||~A desforra é mais.
+ad: E assim acaba mais uma noite.||~Ninguém ficou mais inteligente.
+ad: Obrigado por jogarem.|Eu volto sempre.||~Está no contrato.
+ini: Começa aqui.||Não agradeças.
+ini: Escolhi à sorte.|Juro.||~Mais ou menos.
+ini: Esta é para ti.|~Com carinho.
+ini: Segura nisto.|O que é que pode correr mal?
+ini: Tens cara de quem aguenta.||Mentira. / Mas tens cara.
+ini: Já acendi.|Agora o problema é teu.
+ini: Para ti,|com os cumprimentos da casa.
+ini: A bomba gosta de ti.||~Eu também não percebo.
+ini: Não olhes para o lado.|É mesmo para ti.
+ini: Respira fundo.||Já está? / Azar, / o tempo está a contar.
+ini: A sorte escolheu-te.||~A sorte tem muita graça.
+ini: Alguém tem de começar,|e vais ser tu.
+ini: Vamos lá ver se me surpreendes.
+fio: Só te resta uma vida.|Sem pressão.||Estou a brincar. / Muita pressão.
+fio: Estás por um fio.|Eu, se fosse a ti, | respondia depressa.
+fio: Última vida.|Já escolheste o que vais dizer aos teus pais?
+fio: Cuidado,||que a seguir | ~já não há mais.
+bum: Bum!|E lá se foi uma vida.
+bum: Cheira a queimado.||E desta vez não sou eu.
+bum: Ficou com ela na mão.||~Um clássico.
+bum: Que explosão tão bonita.||~Para quem viu de longe.
+bum: Alguém traga uma vassoura.
+bum: Tanta gente à volta,||e a bomba ficou contigo. | ~É destino.
+bum: Pum!|Acordaste o prédio inteiro.
+bum: Uma vida a menos.|Mas continuas com muito estilo.
+bum: Isto não estava no guião.||Mas fica.
+bum: Faltou pouco.||Faltou tudo, / na verdade.
+bum: Olha, / fez-se luz.
+bum: Essa bomba era para passar aos outros.||~É esse o jogo.
+bum: A bomba rebentou, e o orgulho também.
+bum: Que maravilha!|Vou pedir para repetirem em câmara lenta.
+tz: Por um triz!|E com um sorriso na cara, | viram?
+tz: Safou-se no último segundo.||Que nojo de sorte.
+tz: Passou a bomba e fugiu.||Isto é que é amizade.
+tz: Um segundo antes!|Se isto não é maldade, | ~é talento.
+fora: E temos um fantasma!||Menos um para jantar.
+fora: Eliminação!|Foi bom enquanto durou.||~Nem foi assim tão bom.
+fora: Um minuto de silêncio.||Pronto, / já chega.
+fora: Adeus!|Agora podes assombrar os outros.||~É o que te resta.
+fora: E saiu do jogo.|Deixa saudades?||~Vamos fingir que sim.
+fora: Passou para o outro lado.||Lá não há perguntas. | ~Que sorte.
+fora: Está fora!|A família foi avisada.
+erro: Não.
+erro: Ai, / ai, / ai.
+erro: Errado,|mas com muita confiança.
+erro: Respira.|+Mas depressa.
+erro: A sério?
+erro: Essa nem o estagiário errava.
+erro: Interessante.||Errado, | mas interessante.
+erro: Vou fingir que não vi.
+erro: Não, não e não.
+erro: Que resposta tão criativa.
+erro: Tenta outra vez.|Com o cérebro.
+erro: Essa doeu-me a mim.
+erro: Continua,|que eu tenho a noite toda.||Tu é que não.
+erro: A tua professora está a ver isto.
+erro: Estava quase, quase.||~Mentira, não estava.
+erro: Resposta errada.|Mas dita com muito charme.
+sab: O fantasma baralhou tudo!|Nem no além dá descanso.
+sab: Mau perder,|até depois da morte.||~Respeito.
+sab: Um fantasma mexeu nisto tudo.||Há gente que não sabe descansar.
+rap: Olha,|afinal sabe.
+rap: Que rapidez!|Alguém andou a treinar em casa.
+rap: Calma,|deixa alguma coisa para os outros.
+rap: Impressionante.||~Para esta hora.
+rap: Muito bem.|Vou fingir que não estou impressionado.
+rap: Isso foi sorte.||Não foi?
+rap: Mas que mãos são essas?
+rap: Isto foi tão rápido que até me assustei.
+bra: Está em brasa!|E o rastilho encolheu para todos.
+bra: Quatro seguidas!|Os outros que se amanhem.
+bra: Imparável!|Alguém verifique se não é um robô.
+pes: Outra vez os mesmos?|Isto já é pessoal.
+pes: Há aqui contas antigas por resolver.||~Adoro.
+pes: Vocês os dois precisam de conversar.
+pes: Que perseguição tão bonita.||~Continuem.
+alem: Voltou do além!||Nem lá em cima fizeram questão.
+alem: Voltou à vida!|O jogo perdeu qualidade, / mas ganhou emoção.
+dobro: Ronda a dobrar!|Quem rebentar perde duas vidas.||Eu não faço as regras. | ~Por acaso, faço.
+dobro: Esta vale por duas!|É como o supermercado,||~mas com explosões.
+cego: Bomba maluca!|É ela que escolhe para onde vai.||~Tem mais juízo do que vocês.
+cego: A bomba enlouqueceu!|Agora vai para onde lhe apetece.||~Como o meu gato.
+curto: Rastilho curto!||Como a minha paciência.|+Despachem-se!
+curto: Rastilho curtinho!|Quem pestanejar, | perde.
+som: Um, / dois, / som.|Estão a ouvir?||~Que pena. | Agora já não me calo.
+ent: Mais uma pessoa corajosa.||~Ou distraída.
+ent: Entrou mais alguém.||O nível desce.
+ent: Olha, / mais lenha para a fogueira.
+ent: Chegou reforço.|Ou vítima. / Logo se vê.
+rv: Ficámos todos a saber.
+rv: Há coisas que não se perguntam.
+rv: Eu não comento.||Mentira. | Comento: / meu Deus.
+rv: Informação a mais.
+rv: E dizem isto em voz alta?
+rv: Vou precisar de uns minutos.
+rv: Isto explica muita coisa.
+rv: Isto explica muita coisa sobre vocês.
+gnb: A vitória vai para a máquina.|Não digam a ninguém.
+gnb: Os robôs ganharam.||É assim que começa.
+gnb: Foram derrotados por um boneco.|Eu nem sei o que dizer.
+idem: Outra vez?||Já devias ter cartão de cliente.
+idem: A mesma pessoa.|Eu nem vou comentar.||~Duas vezes.
+idem: Estás a colecionar explosões?
+duo: Só restam duas pessoas.||~Uma delas vai ficar insuportável.
+duo: É a final!|Já não há amigos. | Só há bomba.
+duo: Dois finalistas, / uma bomba.||É quase um poema.
+len: Estamos à espera.
+len: Com calma.||É só uma bomba.
+len: Queres um café, / enquanto pensas?
+len: Eu envelheci dois anos agora.
+len: Tique, / taque. | Não é indireta.
+len: Precisas de ajuda?||Também não te dava.
+len: Está aí alguém, ou adormeceste?
+esc: Escolhe alguém.|Não é um casamento.
+esc: Passa isso a alguém!
+esc: Estás a fazer uma lista de inimigos?
+esc: Escolhe depressa, / que a bomba não espera.
+esp: Estou à espera.|Tenho tempo.||~Não tenho mais nada.
+esp: Falta gente.|Chamem o vizinho. / Chamem a avó.
+esp: Então?|Eu maquilhei-me para isto.
+per: Respondam às perguntas com sinceridade.||~Eu depois uso isso contra vocês.
