@@ -265,3 +265,22 @@ ult: Devagar se vai ao longe!||~Mas não neste jogo.
 ult: Alguém adormeceu! Toma, acorda com isto!
 ult: Ficaste para último! Que surpresa!||~Não é surpresa nenhuma.
 ult: O último a chegar leva a bomba para casa!
+equ: Hoje joga-se em equipas! A bomba vai sempre para o outro lado!||~Façam favor de ser maus.
+equ: Duas equipas, uma bomba! Cada equipa tem cinco vidas!||~Gastem-nas com juízo.
+equ: Equipas prontas? As vidas são de todos, e a culpa também!
+tfi: Esta equipa só tem uma vida! Agora é que vai ser!
+tfi: Última vida da equipa!||~Sem querer assustar ninguém.
+tfi: Mais uma explosão, e acabou-se a equipa!
+tfo: Acabaram-se as vidas! A equipa inteira foi pelos ares!
+tfo: E lá se foi a última!||~Já podem discutir de quem foi a culpa.
+tfo: Que final! Uma equipa inteira, de uma vez só!
+tfr: Depois de tanta explosão, só sobrou uma equipa!||E foi!
+tfr: Atenção, atenção! A equipa vencedora desta noite||é!
+tga: Que equipa! Que união!||~Que grande sorte!
+tga: Parabéns à equipa toda! O prémio é para dividir!||~Não há prémio.
+tga: Ganharam todos juntos! Quase me veio uma lágrima!||~Era fumo.
+tga: Vitória de equipa! E os outros||~podem arrumar a cozinha!
+tsa: Sabotagem! Isto é jogo sujo, e eu adoro!
+tsa: Alguém do outro lado mexeu nisto!
+tsa: Que maldade! Trocaram-te o desafio!
+tsa: Sabotagem! Eu vi tudo, mas não digo nada!
