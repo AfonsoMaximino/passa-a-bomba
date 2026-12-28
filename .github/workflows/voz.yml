@@ -4,6 +4,9 @@ on:
   push:
     paths: ['voz/**', '.github/workflows/voz.yml']
   workflow_dispatch:
+concurrency:
+  group: voz
+  cancel-in-progress: true
 permissions:
   contents: write
 jobs:
@@ -17,7 +20,7 @@ jobs:
           python-version: '3.12'
       - run: |
           sudo apt-get update -q && sudo apt-get install -yq ffmpeg
-          pip install -q piper-tts sherpa-onnx soundfile numpy
+          pip install -q praat-parselmouth piper-tts sherpa-onnx soundfile numpy
           B=https://github.com/k2-fsa/sherpa-onnx/releases/download
           curl -sSfL $B/tts-models/vits-piper-pt_PT-tugao-medium.tar.bz2 | tar xj
           curl -sSfL $B/asr-models/sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8.tar.bz2 | tar xj
@@ -27,4 +30,4 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add public/voz.mp3 public/voz.json
           git diff --cached --quiet || git commit -m "Voz do apresentador"
-          git pull --rebase -q && git push
+          git pull --rebase -X theirs -q && git push
