@@ -289,3 +289,37 @@ sal: Que pontaria! Nem um tomate se perdeu!
 sal: Tanto tomate! Agora só falta a alface!
 sal: Ninguém teve pena! Ninguém!
 sal: Chuva de tomates! O público falou!
+crg: São cinco rondas, e ninguém é eliminado! Rapidez dá pontos, a bomba tira dez! Os dois melhores fazem um duelo!||~Simples, não é?
+crg: Hoje é a sério! Quem responde depressa ganha pontos! Quem rebenta perde dez! No fim, há duelo!||~Leiam as lágrimas pequeninas.
+cro: Todos ao botão! Rapidez são pontos!
+cro: Nova ronda! Dedos prontos, cabeça ligada!
+cro: Esta é para todos! Não vale copiar pelo vizinho!
+cro: Vamos a mais uma! Mostrem lá o que valem!
+cro: Atenção, atenção! Vem aí mais uma ronda!
+crf: É a última ronda! Agora é que se vê quem tem nervos!
+crf: Última ronda! Quem quer ir à final, é agora!
+cps: Que velocidade! Os outros ainda estão a ler a pergunta!
+cps: Primeiro lugar! E nem despenteou!
+cps: Isto é que são reflexos!||~Ou muito tempo livre.
+cps: Foi num instante! Eu nem acabei de respirar!
+cla: Lá em cima está-se muito bem! Boa vista?
+cla: Continua à frente!||~E já se nota na cara.
+cla: Vai a ganhar! Aproveita, que isto muda depressa!
+clm: Temos novo líder! Mudou tudo!
+clm: Olha a troca! O trono já tem outro dono!
+clm: Que reviravolta! Eu nunca duvidei!||~Duvidei, sim.
+clu: Em último lugar, mas com muita dignidade!||~Alguma.
+clu: Lá em baixo também se está bem! É mais fresquinho!
+clu: O último lugar também é um lugar!
+clu: Ainda dá para recuperar!||~Com muita, muita fé.
+cfi: Temos finalistas! Quem está de fora, escolha por quem torce!
+cfi: É o grande duelo! Escolham já o vosso campeão!
+cfi: Dois finalistas, uma bomba! Façam as vossas apostas!||~Sem dinheiro, que eu não quero problemas.
+cdu: O mais rápido empurra a bomba! Preparados? Já!
+cdu: Quem acertar primeiro empurra! Olhos no telemóvel! Já!
+cdu: Um contra o outro! Que ganhe o melhor! Já!
+cms: Empate! O próximo a acertar ganha!
+cms: Está tudo igual! A próxima decide!
+cdf: Acabou! Que duelo! Que final!
+cdf: E rebentou! Está encontrado o vencedor!
+cdf: Bum! Foi até ao último segundo!
